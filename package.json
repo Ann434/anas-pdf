@@ -1,0 +1,44 @@
+{
+  "name": "anas-pdf",
+  "version": "0.1.0",
+  "description": "A free, open-source pure Node.js library for creating PDF documents",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "example": "node examples/hello.js",
+    "example:invoice": "node examples/invoice.js"
+  },
+  "keywords": [
+    "pdf",
+    "pdf-generator",
+    "pdf-writer",
+    "document",
+    "nodejs",
+    "open-source"
+  ],
+  "author": "Anas",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anas/anas-pdf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anas/anas-pdf/issues"
+  },
+  "homepage": "https://github.com/anas/anas-pdf#readme"
+}
